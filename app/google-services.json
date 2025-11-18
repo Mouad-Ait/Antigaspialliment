@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "129859410372",
+    "project_id": "antigaspillageapp",
+    "storage_bucket": "antigaspillageapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129859410372:android:1e5da351e2dc82d7aeac91",
+        "android_client_info": {
+          "package_name": "com.emsi.gaspi_alliment"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "129859410372-e4kkdk8csa3ocrl2ufsdg5j48vf6uhnm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emsi.gaspi_alliment",
+            "certificate_hash": "5a2986b0461bc15d50665b07e1818f32963f6b73"
+          }
+        },
+        {
+          "client_id": "129859410372-qarffmq1ilibvjl3qiefu5morrolra1c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnnqaZnlf-ngy5OlS1xEGwZsqbZIj9guk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "129859410372-qarffmq1ilibvjl3qiefu5morrolra1c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

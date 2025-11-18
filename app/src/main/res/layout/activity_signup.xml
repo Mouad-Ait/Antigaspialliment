@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/signupback"
+    android:gravity="center">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo_image"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:src="@drawable/logo"
+        android:contentDescription="Logo"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Champ email -->
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:inputType="textEmailAddress" />
+
+    <!-- Champ mot de passe -->
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:hint="Mot de passe"
+        android:inputType="textPassword" />
+
+    <!-- Champ confirmation mot de passe -->
+    <EditText
+        android:id="@+id/confirm_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:hint="Confirmer le mot de passe"
+        android:inputType="textPassword" />
+
+    <!-- Choix du type d'utilisateur -->
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/client_radio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Client"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/seller_radio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vendeur"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textStyle="bold" />
+    </RadioGroup>
+
+    <!-- Bouton d'inscription -->
+    <Button
+        android:id="@+id/signup_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:backgroundTint="#FA8B27"
+        android:text="S'inscrire"
+        android:textAllCaps="true"
+        android:textStyle="bold" />
+
+    <!-- Bouton inscription avec Google -->
+    <Button
+        android:id="@+id/google_signup_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#67F413"
+        android:text="S'inscrire avec Google"
+        android:textAllCaps="true"
+        android:textStyle="bold" />
+
+    <!-- Lien pour se connecter si déjà inscrit -->
+    <TextView
+        android:id="@+id/login_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingTop="16dp"
+        android:text="Déjà inscrit ? Connectez-vous ici"
+        android:textAllCaps="true"
+        android:textColor="@color/black"
+        android:textStyle="bold|italic" />
+</LinearLayout>
+

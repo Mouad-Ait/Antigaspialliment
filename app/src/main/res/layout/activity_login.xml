@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/loginback"
+    android:gravity="center">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo_image"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:src="@drawable/logo"
+        android:contentDescription="Logo"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Champ email -->
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:paddingTop="20dp"
+        android:inputType="textEmailAddress" />
+
+    <!-- Champ mot de passe -->
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mot de passe"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:paddingTop="20dp"
+        android:inputType="textPassword" />
+
+    <!-- Bouton de connexion -->
+    <Button
+        android:id="@+id/login_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#F27902"
+        android:paddingTop="2dp"
+        android:text="Se connecter"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textStyle="bold|italic" />
+
+
+    <!-- Bouton Google -->
+    <Button
+        android:id="@+id/google_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#80EB60"
+        android:paddingTop="2dp"
+        android:text="Se connecter avec Google"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textStyle="bold|italic" />
+
+    <!-- Liens supplémentaires -->
+    <TextView
+        android:id="@+id/signup_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingTop="20dp"
+        android:text="Pas encore inscrit ? Inscrivez-vous ici"
+        android:textAllCaps="true"
+        android:textColor="@color/black"
+        android:textStyle="bold|italic" />
+
+    <TextView
+        android:id="@+id/forgot_password_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingTop="20dp"
+        android:text="Mot de passe oublié ?"
+        android:textAllCaps="true"
+        android:textColor="@color/black"
+        android:textStyle="bold|italic" />
+</LinearLayout>

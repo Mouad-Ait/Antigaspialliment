@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="30dp"
+    android:background="@color/loginback"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="659dp"
+        android:orientation="vertical"
+        android:background="@drawable/loginback">
+
+        <ImageView
+            android:id="@+id/imageProduit"
+            android:layout_width="235dp"
+            android:layout_height="154dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_add_photo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Appuyez sur l’image pour l’ajouter"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray" />
+
+        <EditText
+            android:id="@+id/editNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nom du produit"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editPrix"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Prix (DH)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/editQuantite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantité"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/editDateExpiration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:hint="Date d'expiration"
+            android:inputType="date" />
+
+        <Button
+            android:id="@+id/btnPublier"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Publier le produit" />
+    </LinearLayout>
+</LinearLayout>
